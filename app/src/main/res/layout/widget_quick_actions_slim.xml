@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_quick_fill" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="10dp" android:paddingVertical="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <FrameLayout android:id="@+id/slot1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                <FrameLayout android:id="@+id/slot1_circle" android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:id="@+id/slot1_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_icon_circle" android:importantForAccessibility="no" />
+                    <ImageView android:id="@+id/slot1_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/slot2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                <FrameLayout android:id="@+id/slot2_circle" android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:id="@+id/slot2_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_icon_circle" android:importantForAccessibility="no" />
+                    <ImageView android:id="@+id/slot2_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/slot3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                <FrameLayout android:id="@+id/slot3_circle" android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:id="@+id/slot3_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_icon_circle" android:importantForAccessibility="no" />
+                    <ImageView android:id="@+id/slot3_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/slot4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                <FrameLayout android:id="@+id/slot4_circle" android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:id="@+id/slot4_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_icon_circle" android:importantForAccessibility="no" />
+                    <ImageView android:id="@+id/slot4_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/slot5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                <FrameLayout android:id="@+id/slot5_circle" android:layout_width="40dp" android:layout_height="40dp">
+                    <ImageView android:id="@+id/slot5_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_icon_circle" android:importantForAccessibility="no" />
+                    <ImageView android:id="@+id/slot5_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@+id/pill" android:layout_width="match_parent" android:layout_height="32dp" android:layout_marginTop="6dp">
+        <ImageView android:id="@+id/pill_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/widget_pill_slim_background" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center">
+            <ImageView android:id="@+id/pill_icon" android:layout_width="18dp" android:layout_height="18dp" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/pill_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+                android:maxLines="1" android:ellipsize="end" android:textColor="#F1F5F9" android:textSize="13sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

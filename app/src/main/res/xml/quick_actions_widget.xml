@@ -1,0 +1,11 @@
+<!-- Size lock: max height 110dp keeps it to 2 rows (a bigger value let One UI stretch to 3 rows). Max width stays 340dp so the first placement is the full 4 columns; 250dp made One UI start at 3 columns. Shrinking is still allowed down to the min sizes. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp" android:minHeight="110dp"
+    android:minResizeWidth="250dp" android:minResizeHeight="60dp"
+    android:maxResizeWidth="340dp" android:maxResizeHeight="110dp"
+
+    android:targetCellWidth="4" android:targetCellHeight="2"
+    android:updatePeriodMillis="0" android:configure="com.recall.app.widget.WidgetConfigActivity"
+    android:widgetFeatures="reconfigurable|configuration_optional" android:initialLayout="@layout/widget_quick_actions"
+    android:previewLayout="@layout/widget_quick_actions" android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen" android:description="@string/quick_actions_widget_description" />

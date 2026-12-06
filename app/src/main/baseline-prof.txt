@@ -1,0 +1,5 @@
+# Baseline profile for Recall: tells Android to pre-compile the app's own code at install time, so the first
+# composition of Today (and the other tabs) no longer runs as slow, un-optimised code on a cold start.
+# H = hot, S = startup, P = post-startup. Compose / Material / AndroidX already ship their own profiles.
+HSPLcom/recall/app/**;->**(**)**
+Lcom/recall/app/**;

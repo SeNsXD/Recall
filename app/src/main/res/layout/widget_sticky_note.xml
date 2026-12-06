@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sticky note widget. Everything is drawn from white shapes that StickyNoteWidget tints with the widget theme
+  (wallpaper colours, the app's theme, or a picked theme). The android:tint values below are only the
+  starting look (the app's default dark theme), used by the widget picker preview.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_sticky_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Paper -->
+    <ImageView
+        android:id="@+id/widget_sticky_paper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_sticky_paper"
+        android:tint="#162444"
+        android:importantForAccessibility="no" />
+
+    <!-- Tape -->
+    <ImageView
+        android:id="@+id/widget_sticky_tape"
+        android:layout_width="40dp"
+        android:layout_height="11dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="4dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_sticky_solid"
+        android:tint="#345086"
+        android:importantForAccessibility="no" />
+
+    <!-- Content -->
+    <LinearLayout
+        android:id="@+id/widget_sticky_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="16dp">
+
+        <!-- Left column: "Sticky note" label + ruled "Jot down an idea" area -->
+        <LinearLayout
+            android:id="@+id/widget_sticky_left_col"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_sticky_header_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="2dp"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="Sticky note"
+                android:textColor="#8EB8FF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:id="@+id/widget_sticky_jot_box"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <!-- Ruled lines: rows are a fixed 22dp so the hint text sits on the first line -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <ImageView android:layout_width="match_parent" android:layout_height="21dp" android:importantForAccessibility="no" />
+                    <ImageView
+                        android:id="@+id/widget_sticky_line_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/widget_sticky_solid"
+                        android:tint="#2A3854"
+                        android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="match_parent" android:layout_height="21dp" android:importantForAccessibility="no" />
+                    <ImageView
+                        android:id="@+id/widget_sticky_line_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/widget_sticky_solid"
+                        android:tint="#2A3854"
+                        android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="match_parent" android:layout_height="21dp" android:importantForAccessibility="no" />
+                    <ImageView
+                        android:id="@+id/widget_sticky_line_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/widget_sticky_solid"
+                        android:tint="#2A3854"
+                        android:importantForAccessibility="no" />
+                    <ImageView android:layout_width="match_parent" android:layout_height="21dp" android:importantForAccessibility="no" />
+                    <ImageView
+                        android:id="@+id/widget_sticky_line_4"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/widget_sticky_solid"
+                        android:tint="#2A3854"
+                        android:importantForAccessibility="no" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/widget_sticky_jot_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="21dp"
+                    android:layout_gravity="top|start"
+                    android:layout_marginStart="2dp"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="Jot down an idea…"
+                    android:textColor="#A7BBE0"
+                    android:textSize="13sp" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="temporary_click_widget_title">Temporary Click</string>
+    <string name="quick_actions_widget_title">Recall quick actions</string>
+    <string name="quick_actions_widget_description">Resizable: 4x1 or 4x2 quick actions</string>
+    <string name="sticky_note_widget_title">Sticky Note</string>
+    <string name="sticky_note_widget_description">Sticky note on your home screen: tap it to jot a note fast. Choose app or device colours with Customize.</string>
+</resources>

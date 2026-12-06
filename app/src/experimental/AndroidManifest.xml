@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions required exclusively for Recall X Echo Wake -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application>
+        <!-- Background microphone monitoring service for Echo Wake double clap -->
+        <service
+            android:name="com.recall.app.experimental.echowake.EchoWakeService"
+            android:foregroundServiceType="microphone"
+            android:exported="false" />
+
+        <!-- Floating hands-free Echo interface presented over lock screen -->
+        <activity
+            android:name="com.recall.app.experimental.echowake.EchoWakeActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+
+        <!-- Echo Wake broadcast receiver for persistent notification actions and reboot re-arming -->
+        <receiver
+            android:name="com.recall.app.experimental.echowake.EchoWakeReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="com.recall.app.experimental.echowake.ACTION_STOP" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

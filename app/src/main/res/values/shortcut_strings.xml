@@ -1,0 +1,7 @@
+<resources>
+    <color name="temporary_click_shortcut_background">#191A1F</color>
+    <string name="temporary_click_shortcut_add">Add to Home screen</string>
+    <string name="temporary_click_shortcut_requested">Confirm adding the shortcut in your launcher.</string>
+    <string name="temporary_click_shortcut_unsupported">Your launcher does not support adding shortcuts from Recall.</string>
+    <string name="temporary_click_shortcut_failed">Could not request the shortcut. Please try again.</string>
+</resources>

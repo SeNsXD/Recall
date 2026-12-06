@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Only these scoped temporary directories are shareable, never all of cacheDir. -->
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="shared" path="shared/" />
+    <cache-path name="recordings" path="recordings/" />
+    <!-- Unsaved Ask drafts only; never the rest of cacheDir. -->
+    <cache-path name="ask_attachments" path="ask_attachments/" />
+    <!-- Drop files, opened with ACTION_VIEW. Only filesDir/drop/; photos and the rest stay private. -->
+    <files-path name="drop" path="drop/" />
+    <files-path name="saved_files" path="files/" />
+    <files-path name="thing_photos" path="thing_photos/" />
+    <files-path name="custom_library" path="custom_library/" />
+    <files-path name="screenshots" path="screenshots/" />
+    <files-path name="receipts" path="receipts/" />
+    <files-path name="warranties" path="warranties/" />
+    <files-path name="subscriptions" path="subscriptions/" />
+    <files-path name="voice_notes" path="voice_notes/" />
+    <!-- Downloaded APK updates for package installer -->
+    <cache-path name="updates" path="updates/" />
+</paths>
